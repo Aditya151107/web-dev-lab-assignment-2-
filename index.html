@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website of Aditya Kumar, a B.Tech student learning web development.">
+  <title>Aditya Kumar | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="site-header" id="home">
+    <div class="header-inner">
+      <a class="logo" href="#home">Aditya Kumar<span>.</span></a>
+
+      <nav class="navbar" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <p class="eyebrow">Web Dev I Lab Assignment 2</p>
+        <h1 id="hero-heading">Hello, I'm <span class="accent">Aditya Kumar</span>.</h1>
+        <p>
+          I am a B.Tech student at K.R. Mangalam University who enjoys turning
+          ideas into clean, responsive, and user-friendly web pages. This portfolio
+          is built with semantic HTML and a single external stylesheet.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#contact">Contact Me</a>
+        </div>
+        <p class="hero-badge">Open to learning new skills</p>
+      </div>
+
+      <img class="profile-photo" src="images/profile.svg" alt="Illustrated profile portrait of Aditya Kumar" width="400" height="400">
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p class="section-intro">A little background about the person behind this page.</p>
+
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>My Journey</h3>
+          <p>
+            I started with basic HTML tags and gradually moved into CSS layouts,
+            tables, forms, and styling techniques. Every lab assignment helps me
+            understand how structure and design work together on the web.
+          </p>
+          <p>
+            My goal is to become confident in front-end development and then
+            explore JavaScript, databases, and full-stack projects. I like
+            practical learning, neat code, and pages that feel simple to use.
+          </p>
+        </article>
+
+        <aside class="info-card">
+          <h3>Quick Facts</h3>
+          <ul class="fact-list">
+            <li><strong>Course:</strong> B.Tech</li>
+            <li><strong>University:</strong> K.R. Mangalam University</li>
+            <li><strong>Subject:</strong> Web Development I</li>
+            <li><strong>Focus:</strong> HTML5 &amp; CSS3</li>
+            <li><strong>Interests:</strong> Web design, Python, Git</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
+      <p class="section-intro">Tools and technologies I have practised so far.</p>
+
+      <div class="table-wrap">
+        <table class="skills-table">
+          <caption>Skill summary — updated for Web Dev I Lab Assignment 2</caption>
+          <thead>
+            <tr>
+              <th>Skill</th>
+              <th>Level</th>
+              <th>Used For</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML5</td>
+              <td>Comfortable</td>
+              <td>Semantic page structure</td>
+            </tr>
+            <tr>
+              <td>CSS3</td>
+              <td>Comfortable</td>
+              <td>Layout, colours, and responsiveness</td>
+            </tr>
+            <tr>
+              <td>JavaScript</td>
+              <td>Learning</td>
+              <td>Basic interactivity</td>
+            </tr>
+            <tr>
+              <td>Python</td>
+              <td>Comfortable</td>
+              <td>College programming labs</td>
+            </tr>
+            <tr>
+              <td>Git &amp; GitHub</td>
+              <td>Learning</td>
+              <td>Version control and submissions</td>
+            </tr>
+            <tr>
+              <td>SQL</td>
+              <td>Basic</td>
+              <td>Storing and querying data</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <p class="section-intro">A couple of small projects from my lab practice.</p>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="images/project-preview.svg" alt="Preview illustration of a restaurant ordering webpage" width="640" height="360">
+          <div class="project-body">
+            <h3>Restaurant Ordering Website</h3>
+            <p>
+              A fictional restaurant page with a menu table, special offer,
+              multimedia section, and an order form. Built using HTML5 and CSS3.
+            </p>
+            <a class="text-link" href="#contact">Ask me about this project &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-body project-body-only">
+            <h3>Personal Portfolio</h3>
+            <p>
+              This website itself. It uses an external stylesheet, custom fonts,
+              a styled skills table, hover effects, and fixed back-to-top navigation.
+            </p>
+            <a class="text-link" href="#top">Back to top &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p class="section-intro">Have a suggestion or want to connect? Send a message.</p>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Your name" minlength="2" required>
+          </div>
+
+          <div class="form-field">
+            <label for="email-address">Email Address</label>
+            <input type="email" id="email-address" name="email-address" placeholder="you@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What is this about?" maxlength="80" required>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." minlength="10" required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <button type="reset" class="btn btn-secondary">Reset Form</button>
+        </div>
+      </form>
+
+      <p class="contact-note">Or email me at <a href="mailto:aditya@example.com">aditya@example.com</a>.</p>
+    </section>
+  </main>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">&#8593;</a>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Aditya Kumar. Web Dev I Lab Assignment 2.</p>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
